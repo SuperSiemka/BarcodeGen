@@ -15,12 +15,9 @@ Zbudowana w Pythonie (CustomTkinter + Pillow + python-barcode).
 
 ## Uruchomienie na nowym komputerze
 
-### 1. Sklonuj repozytorium
+### 1. Rozpakuj archiwum
 
-```bash
-git clone https://github.com/SuperSiemka/BarcodeGen.git
-cd BarcodeGen
-```
+Rozpakuj otrzymany plik ZIP i wejdź do folderu `BarcodeGen`.
 
 ### 2. (Opcjonalnie) Utwórz wirtualne środowisko
 
