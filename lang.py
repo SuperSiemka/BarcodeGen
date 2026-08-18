@@ -47,6 +47,16 @@ LANG = {
             "6. JĘZYK / MOTYW\n"
             "   • Przyciski w prawym górnym rogu: język PL/EN, jasny/ciemny motyw.\n"
             "     Zmiana języka zachowuje wpisane kody.\n"
+            "\n"
+            "7. BIBLIOTEKI OPEN SOURCE\n"
+            "   • BarcodeGen korzysta z bibliotek open source na licencjach MIT, BSD,\n"
+            "     HPND i Apache-2.0: CustomTkinter (© Tom Schimansky), python-barcode\n"
+            "     (© Thorsten Weimann i in.), Pillow (© Jeffrey A. Clark i współautorzy),\n"
+            "     openpyxl (© Eric Gazoni, Charlie Clark), et-xmlfile, darkdetect\n"
+            "     (© Alberto Sottile), packaging oraz Tcl/Tk i CPython.\n"
+            "   • Pełna ewidencja z wersjami i treścią licencji: plik\n"
+            "     THIRD-PARTY-NOTICES.md w repozytorium projektu:\n"
+            "     https://github.com/SuperSiemka/BarcodeGen/blob/master/THIRD-PARTY-NOTICES.md\n"
         ),
         "input_label":      "Kody do wygenerowania (każdy w osobnej linii, max 100):",
         "import_excel":     "Importuj z Excela (.xlsx)",
@@ -143,6 +153,16 @@ LANG = {
             "6. LANGUAGE / THEME\n"
             "   • Buttons in the top-right corner: PL/EN language, light/dark theme.\n"
             "     Switching language keeps the codes you already typed.\n"
+            "\n"
+            "7. OPEN SOURCE LIBRARIES\n"
+            "   • BarcodeGen uses open source libraries under the MIT, BSD, HPND and\n"
+            "     Apache-2.0 licences: CustomTkinter (© Tom Schimansky), python-barcode\n"
+            "     (© Thorsten Weimann et al.), Pillow (© Jeffrey A. Clark and\n"
+            "     contributors), openpyxl (© Eric Gazoni, Charlie Clark), et-xmlfile,\n"
+            "     darkdetect (© Alberto Sottile), packaging, plus Tcl/Tk and CPython.\n"
+            "   • Full notices with versions and licence texts are in the\n"
+            "     THIRD-PARTY-NOTICES.md file in the project repository:\n"
+            "     https://github.com/SuperSiemka/BarcodeGen/blob/master/THIRD-PARTY-NOTICES.md\n"
         ),
         "input_label":      "Codes to generate (one per line, max 100):",
         "import_excel":     "Import from Excel (.xlsx)",

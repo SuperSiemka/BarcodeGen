@@ -61,6 +61,7 @@ BarcodeGen/
 ├── lang.py           # Tłumaczenia PL / EN
 ├── build.bat         # Skrypt budujący plik .exe (PyInstaller)
 ├── requirements.txt  # Zależności Python
+├── THIRD-PARTY-NOTICES.md  # Ewidencja bibliotek open source
 ├── icon.ico / icon.png
 └── logo.ico / logo.png
 ```
@@ -74,6 +75,17 @@ Ustawienia aplikacji (folder wyjściowy, DPI, skala itp.) są zapisywane w rejes
 ```
 HKEY_CURRENT_USER\Software\BarcodeGen
 ```
+
+---
+
+## Biblioteki open source
+
+BarcodeGen korzysta z bibliotek open source (CustomTkinter, python-barcode, Pillow,
+openpyxl i ich zależności). Wszystkie są na licencjach permisywnych — MIT, BSD, HPND,
+Apache-2.0 — więc nie nakładają na BarcodeGen wymogu otwarcia kodu. Pełna ewidencja
+wraz z wersjami, licencjami i notami o prawach autorskich:
+
+**[THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)**
 
 ---
 
